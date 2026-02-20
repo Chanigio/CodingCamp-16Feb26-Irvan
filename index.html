@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>To Do List</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<div class="container">
+
+        <!-- TITLE -->
+        <h1 class="main-title">To Do List</h1>
+
+        <!-- STATS -->
+        <div class="stats">
+        <div class="stat-box">
+            <h3>Total Tasks</h3>
+            <p class="total" id="totalCount">0</p>
+        </div>
+        <div class="stat-box">
+            <h3>Completed</h3>
+            <p class="completed" id="completedCount">0</p>
+        </div>
+        <div class="stat-box">
+            <h3>Pending</h3>
+            <p class="pending" id="pendingCount">0</p>
+        </div>
+        <div class="stat-box">
+            <h3>Progress</h3>
+            <p class="progress" id="progressPercent">0%</p>
+        </div>
+    </div>
+
+    <div class="progress-bar">
+        <div class="progress-fill" id="progressBar"></div>
+    </div>
+
+    <!-- INPUT -->
+    <div class="input-area">
+        <input type="text" id="taskInput" placeholder="Add a to do list...">
+        <input type="date" id="dateInput">
+        <button class="add-btn" onclick="addTask()">+</button>
+    </div>
+
+    <!-- SEARCH + DELETE -->
+    <div class="actions">
+        <input type="text" id="searchInput" placeholder="Search tasks...">
+        <button class="delete-all" onclick="deleteAll()">Delete All</button>
+    </div>
+
+    <!-- TABLE -->
+    <table>
+        <thead>
+            <tr>
+                <th>Task</th>
+                <th>Due Date</th>
+                <th>Status</th>
+                <th>Actions</th>
+            </tr>
+        </thead>
+        <tbody id="taskList"></tbody>
+    </table>
+
+</div>
+
+<script src="js/script.js"></script>
+</body>
+</html>
